@@ -1,6 +1,8 @@
 import scrapy
 from ..items import QuotetutorialItem
 
+import utils.transport
+import utils.session
 class QuoteSpider(scrapy.Spider):
     name = "quotes"
     page_number = 2
